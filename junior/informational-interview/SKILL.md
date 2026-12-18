@@ -1,6 +1,6 @@
 ---
 name: informational-interview
-description: Prepare TIARA questions for an informational interview and draft post-call thank-you notes and follow-up updates. Use when preparing for a networking call, debriefing notes after a call, or keeping in touch with a contact.
+description: Prepare TIARA questions for an informational interview for junior or advertised roles, and draft post-call thank-you notes and follow-up updates. Use when preparing for a networking call, debriefing notes after a call, or keeping in touch with a contact.
 ---
 
 # Informational interview

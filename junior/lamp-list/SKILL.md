@@ -1,6 +1,6 @@
 ---
 name: lamp-list
-description: Build and rank a LAMP list of target employers (List, Alumni, Motivation, Posting) and save it as lamp-list.csv. Use when starting a job search, choosing which employers to target, or prioritising a list of companies.
+description: Build and rank a LAMP list of target employers (List, Alumni, Motivation, Posting) for junior or advertised roles, and save it as lamp-list.csv. Use when starting a job search, choosing which employers to target, or prioritising a list of companies.
 ---
 
 # LAMP list

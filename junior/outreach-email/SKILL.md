@@ -1,6 +1,6 @@
 ---
 name: outreach-email
-description: Pick starter contacts at active employers and draft short outreach emails under 100 words. Use when choosing who to contact at target employers or writing a cold or alumni networking email.
+description: Pick starter contacts at active employers and draft short outreach emails under 100 words for junior or advertised roles. Use when choosing who to contact at target employers or writing a cold or alumni networking email.
 ---
 
 # Outreach email

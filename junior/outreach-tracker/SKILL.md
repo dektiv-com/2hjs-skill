@@ -1,6 +1,6 @@
 ---
 name: outreach-tracker
-description: Track sent outreach emails with the 3B7 follow-up routine in outreach.csv and list what is due today. Use when logging sent emails, checking follow-ups, classifying replies, or rotating in the next employer.
+description: Track sent outreach emails for junior or advertised roles with the 3B7 follow-up routine in outreach.csv and list what is due today. Use when logging sent emails, checking follow-ups, classifying replies, or rotating in the next employer.
 ---
 
 # Outreach tracker
